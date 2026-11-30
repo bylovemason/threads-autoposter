@@ -5125,5 +5125,17 @@
     "date": "2026-11-29",
     "slot": "2026-11-29 19:30",
     "posted_at": "2026-11-29T19:35-05:00"
+  },
+  {
+    "parts": [
+      "Not every expert has a degree.\n\nEvery expert has years."
+    ],
+    "status": "posted",
+    "threads_ids": [
+      "17978883780159985"
+    ],
+    "date": "2026-11-29",
+    "slot": "2026-11-29 20:30",
+    "posted_at": "2026-11-29T20:32-05:00"
   }
 ]
