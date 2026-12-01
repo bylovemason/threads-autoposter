@@ -18,6 +18,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: threads-poster
@@ -36,6 +37,7 @@ jobs:
 
       - name: Post due items until this run's time is up
         env:
+          GH_TOKEN: ${{ github.token }}
           THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
           FORCE_POST: ${{ github.event.inputs.force == 'yes' && '1' || '0' }}
         run: |
@@ -53,14 +55,15 @@ jobs:
             fi
           }
           if [ "$FORCE_POST" = "1" ]; then python post.py; save; exit $?; fi
+          # Keep the chain alive: before this run ends, it starts the next one.
+          # GitHub's own schedule is unreliable, so it's only a backup.
+          trap 'gh workflow run post.yml -R "$GITHUB_REPOSITORY" && echo "Started the next run."' EXIT
           start=$(date +%s)
           while [ $(( $(date +%s) - start )) -lt 20400 ]; do
             h=$((10#$(date -u +%H)))
-            if [ $h -ge 5 ] && [ $h -lt 14 ]; then echo "Outside US posting hours. Done."; break; fi
-            if [ $h -eq 14 ]; then sleep 240; continue; fi
+            if [ $h -ge 5 ] && [ $h -lt 15 ]; then sleep 240; continue; fi   # outside US posting hours: wait
             git pull -q --rebase || true
             python post.py || echo "::warning::post.py reported a problem (see above)."
             save || echo "::error::Could not save queue changes."
-            [ "$(python -c 'import json;print(len(json.load(open("queue.json"))))')" = "0" ] && { echo "Queue empty."; break; }
             sleep 240
           done

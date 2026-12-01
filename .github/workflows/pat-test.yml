@@ -1,9 +1,11 @@
-name: PAT dispatch test
+name: Token dispatch test
 on: workflow_dispatch
+permissions:
+  actions: write
 jobs:
   t:
     runs-on: ubuntu-latest
     steps:
-      - run: gh workflow run stats.yml -R ${{ github.repository }} && echo PAT_CAN_DISPATCH
+      - run: gh workflow run stats.yml -R ${{ github.repository }} && echo TOKEN_CAN_DISPATCH
         env:
-          GH_TOKEN: ${{ secrets.GH_PAT }}
+          GH_TOKEN: ${{ github.token }}
