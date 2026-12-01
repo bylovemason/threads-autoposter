@@ -1,0 +1,9 @@
+name: PAT dispatch test
+on: workflow_dispatch
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - run: gh workflow run stats.yml -R ${{ github.repository }} && echo PAT_CAN_DISPATCH
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT }}
