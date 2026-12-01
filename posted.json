@@ -5185,5 +5185,17 @@
     "date": "2026-11-30",
     "slot": "2026-11-30 23:00",
     "posted_at": "2026-11-30T23:06-05:00"
+  },
+  {
+    "parts": [
+      "Nobody at your company calls you an expert.\n\nThey just bring you every problem nobody else can fix."
+    ],
+    "status": "posted",
+    "threads_ids": [
+      "18120886505593591"
+    ],
+    "date": "2026-11-30",
+    "slot": "2026-11-30 23:06",
+    "posted_at": "2026-11-30T23:12-05:00"
   }
 ]
