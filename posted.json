@@ -5403,5 +5403,17 @@
     "date": "2026-12-01",
     "slot": "2026-12-01 19:30",
     "posted_at": "2026-12-01T19:32-05:00"
+  },
+  {
+    "parts": [
+      "You don't need permission to sell what you know."
+    ],
+    "status": "posted",
+    "threads_ids": [
+      "17982846897174203"
+    ],
+    "date": "2026-12-01",
+    "slot": "2026-12-01 20:30",
+    "posted_at": "2026-12-01T20:34-05:00"
   }
 ]
