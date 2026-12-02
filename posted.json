@@ -5501,5 +5501,17 @@
     "date": "2026-12-02",
     "slot": "2026-12-02 15:30",
     "posted_at": "2026-12-02T15:31-05:00"
+  },
+  {
+    "parts": [
+      "You don't need a big audience.\n\nYou need a small group with a big problem you've already solved."
+    ],
+    "status": "posted",
+    "threads_ids": [
+      "17961562050337670"
+    ],
+    "date": "2026-12-02",
+    "slot": "2026-12-02 17:00",
+    "posted_at": "2026-12-02T17:05-05:00"
   }
 ]
