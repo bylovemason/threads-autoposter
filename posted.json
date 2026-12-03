@@ -5629,5 +5629,17 @@
     "date": "2026-12-03",
     "slot": "2026-12-03 14:00",
     "posted_at": "2026-12-03T14:03-05:00"
+  },
+  {
+    "parts": [
+      "672 hours left in 2026.\n\nEnough to build one thing you own."
+    ],
+    "status": "posted",
+    "threads_ids": [
+      "18097195652195762"
+    ],
+    "date": "2026-12-03",
+    "slot": "2026-12-03 15:30",
+    "posted_at": "2026-12-03T15:32-05:00"
   }
 ]
