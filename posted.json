@@ -5587,5 +5587,17 @@
     "date": "2026-12-03",
     "slot": "2026-12-03 11:00",
     "posted_at": "2026-12-03T11:07-05:00"
+  },
+  {
+    "parts": [
+      "You already did the hardest part.\n\nYou spent years getting good at something."
+    ],
+    "status": "posted",
+    "threads_ids": [
+      "18102048740678848"
+    ],
+    "date": "2026-12-03",
+    "slot": "2026-12-03 12:00",
+    "posted_at": "2026-12-03T12:05-05:00"
   }
 ]
