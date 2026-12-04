@@ -5695,5 +5695,17 @@
     "date": "2026-12-03",
     "slot": "2026-12-03 20:30",
     "posted_at": "2026-12-03T20:33-05:00"
+  },
+  {
+    "parts": [
+      "Your exit doesn't start with quitting.\n\nIt starts with building."
+    ],
+    "status": "posted",
+    "threads_ids": [
+      "17918485179487733"
+    ],
+    "date": "2026-12-03",
+    "slot": "2026-12-03 21:30",
+    "posted_at": "2026-12-03T21:36-05:00"
   }
 ]
