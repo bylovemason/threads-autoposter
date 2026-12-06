@@ -5739,5 +5739,17 @@
     "date": "2026-12-06",
     "slot": "2026-12-06 13:00",
     "posted_at": "2026-12-06T13:04-05:00"
+  },
+  {
+    "parts": [
+      "You've been an expert for years.\n\nYou've just only ever had one client."
+    ],
+    "status": "posted",
+    "threads_ids": [
+      "18045935825639761"
+    ],
+    "date": "2026-12-06",
+    "slot": "2026-12-06 15:00",
+    "posted_at": "2026-12-06T15:01-05:00"
   }
 ]
