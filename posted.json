@@ -5907,5 +5907,17 @@
     "date": "2026-12-08",
     "slot": "2026-12-08 13:00",
     "posted_at": "2026-12-08T13:05-05:00"
+  },
+  {
+    "parts": [
+      "The course you're about to buy teaches something you'll be a beginner at.\n\nThe thing you're already good at is free to start."
+    ],
+    "status": "posted",
+    "threads_ids": [
+      "17981699502170423"
+    ],
+    "date": "2026-12-08",
+    "slot": "2026-12-08 15:00",
+    "posted_at": "2026-12-08T15:02-05:00"
   }
 ]
