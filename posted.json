@@ -5863,5 +5863,17 @@
     "date": "2026-12-07",
     "slot": "2026-12-07 19:00",
     "posted_at": "2026-12-07T19:03-05:00"
+  },
+  {
+    "parts": [
+      "You're not \"just good at your job.\"\n\nYou're sitting on a product."
+    ],
+    "status": "posted",
+    "threads_ids": [
+      "18159879880460636"
+    ],
+    "date": "2026-12-07",
+    "slot": "2026-12-07 21:00",
+    "posted_at": "2026-12-07T21:04-05:00"
   }
 ]
