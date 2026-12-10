@@ -6047,5 +6047,19 @@
     "date": "2026-12-09",
     "slot": "2026-12-09 21:00",
     "posted_at": "2026-12-09T21:03-05:00"
+  },
+  {
+    "parts": [
+      "Your 9-5 has been a paid apprenticeship.\n\nTime to graduate."
+    ],
+    "status": "posted",
+    "threads_ids": [
+      "18144579370545862"
+    ],
+    "date": "2026-12-10",
+    "slot": "2026-12-10 11:30",
+    "posted_at": "2026-12-10T11:33-05:00",
+    "pillar": "batch6",
+    "topic_tag": "Career"
   }
 ]
