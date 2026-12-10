@@ -11,7 +11,7 @@ def get(path, **p):
 print("QUOTA", get("me/threads_publishing_limit", fields="quota_usage,config,reply_quota_usage"))
 print("ACCOUNT", get("me/threads_insights", metric="views,followers_count", since=1761696000))
 posted = json.load(open("posted.json"))
-for x in posted[-130:]:
+for x in posted[int(__import__("os").environ.get("FROM","0")):]:
     ids = x.get("threads_ids") or []
     if not ids: continue
     r = get(f"{ids[0]}/insights", metric="views,likes,replies,reposts,shares")
