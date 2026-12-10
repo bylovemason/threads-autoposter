@@ -188,10 +188,21 @@ def main():
                 params.update(media_type="IMAGE", image_url=media_url(item["image"]))
             else:
                 params.update(media_type="VIDEO", video_url=media_url(item["video"]))
+        # One topic tag per post (Threads allows one), on the first part only.
+        if i == 0 and isinstance(item, dict) and item.get("topic_tag"):
+            params["topic_tag"] = item["topic_tag"]
         if ids:
             params["reply_to_id"] = ids[-1]  # chain each part under the previous one
         try:
-            container = api_post("me/threads", params)
+            try:
+                container = api_post("me/threads", params)
+            except RuntimeError as e:
+                if "topic_tag" not in params:
+                    raise
+                # A rejected topic tag must never cost the post: publish it without the tag.
+                print(f"::warning::Topic tag '{params['topic_tag']}' was refused ({str(e)[:150]}). Posting without it.")
+                params.pop("topic_tag")
+                container = api_post("me/threads", params)
             if params["media_type"] != "TEXT":
                 wait_until_ready(container["id"], token)
             # Meta recommends waiting about 30 seconds before publishing.
@@ -224,6 +235,8 @@ def main():
         "date": today,
         "slot": slot,
         "posted_at": datetime.now(tz).isoformat(timespec="minutes"),
+        # test labels, so results can be compared per post type and topic tag
+        **{k: item[k] for k in ("pillar", "topic_tag", "cta") if isinstance(item, dict) and k in item},
     })
     save(POSTED_FILE, posted)
     save(QUEUE_FILE, remaining)

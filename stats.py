@@ -16,4 +16,4 @@ for x in posted[int(__import__("os").environ.get("FROM","0")):]:
     if not ids: continue
     r = get(f"{ids[0]}/insights", metric="views,likes,replies,reposts,shares")
     m = {d["name"]: d["values"][0]["value"] for d in r.get("data", [])} if "data" in r else r
-    print(x.get("slot"), len(x["parts"]), m, x["parts"][0][:45].replace("\n", " "))
+    print(x.get("slot"), len(x["parts"]), m, x["parts"][0][:45].replace("\n", " "), "|", x.get("pillar", "-"), "|", x.get("topic_tag", "-"), "|", x.get("cta", "-"))
