@@ -6277,5 +6277,13 @@
     "posted_at": "2026-12-12T13:04-05:00",
     "pillar": "batch6",
     "topic_tag": "Entrepreneurship"
+  },
+  {
+    "parts": [
+      "Every expert you admire was once \"just an employee\" too."
+    ],
+    "status": "failed after 3 tries: Threads API error 400: {\"error\":{\"message\":\"Error validating access token: You cannot access the app till you log in to www.threads.com and follow the instructions given.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"ApBeQLBeFlGguyrY39MNvyP\"}}",
+    "date": "2026-12-12",
+    "slot": "2026-12-12 15:00"
   }
 ]
