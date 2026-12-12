@@ -6285,5 +6285,23 @@
     "status": "failed after 3 tries: Threads API error 400: {\"error\":{\"message\":\"Error validating access token: You cannot access the app till you log in to www.threads.com and follow the instructions given.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"ApBeQLBeFlGguyrY39MNvyP\"}}",
     "date": "2026-12-12",
     "slot": "2026-12-12 15:00"
+  },
+  {
+    "parts": [
+      "WHY YOU KEEP PUTTING IT OFF:\n\n1. You think you need a new idea.",
+      "2. You think you need more time.\n3. You think you're not expert enough.\n\nWhat to do with those 5 hours is in my free 9-to-5 Exit Blueprint:\nhttps://bylovemason.com/blueprint",
+      "All 3 are wrong.\n\nYou need the idea you already have, 5 hours a week, and the years you've already put in.\n\nStop putting it off. The free 9-to-5 Exit Blueprint shows the next step.\n\nGet it free here:\nhttps://bylovemason.com/blueprint"
+    ],
+    "status": "posted",
+    "threads_ids": [
+      "18138974746797473",
+      "18107115689057785",
+      "17961949179290490"
+    ],
+    "date": "2026-12-12",
+    "slot": "2026-12-12 17:00",
+    "posted_at": "2026-12-12T17:02-05:00",
+    "pillar": "batch6",
+    "topic_tag": "Career"
   }
 ]
