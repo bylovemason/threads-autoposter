@@ -6388,5 +6388,20 @@
     "pillar": "HOWTO",
     "topic_tag": "Side Hustle",
     "cta": true
+  },
+  {
+    "parts": [
+      "If you've been at your job 5+ years, you're good at it, and you can already see exactly how the next 10 go if you stay, this account is for you."
+    ],
+    "status": "posted",
+    "threads_ids": [
+      "18137483257705366"
+    ],
+    "date": "2026-12-13",
+    "slot": "2026-12-13 17:00",
+    "posted_at": "2026-12-13T17:01-05:00",
+    "pillar": "CALLOUT",
+    "topic_tag": "Career",
+    "cta": false
   }
 ]
