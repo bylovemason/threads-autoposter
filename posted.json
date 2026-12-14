@@ -6420,5 +6420,20 @@
     "pillar": "PAIN",
     "topic_tag": "Entrepreneurship",
     "cta": true
+  },
+  {
+    "parts": [
+      "Your employer bills clients for what you know.\n\nYou get a salary. They keep the margin. That's the whole deal, and you can flip it."
+    ],
+    "status": "posted",
+    "threads_ids": [
+      "18012829721783973"
+    ],
+    "date": "2026-12-13",
+    "slot": "2026-12-13 21:00",
+    "posted_at": "2026-12-13T21:05-05:00",
+    "pillar": "WAYOUT",
+    "topic_tag": "Side Hustle",
+    "cta": false
   }
 ]
