@@ -6494,5 +6494,20 @@
     "pillar": "HOWTO",
     "topic_tag": "Career",
     "cta": true
+  },
+  {
+    "parts": [
+      "This account is for the people who do the job better than the person managing them, and get paid less for it."
+    ],
+    "status": "posted",
+    "threads_ids": [
+      "18135746332836750"
+    ],
+    "date": "2026-12-14",
+    "slot": "2026-12-14 17:00",
+    "posted_at": "2026-12-14T17:01-05:00",
+    "pillar": "CALLOUT",
+    "topic_tag": "Entrepreneurship",
+    "cta": false
   }
 ]
