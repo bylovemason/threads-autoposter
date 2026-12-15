@@ -6541,5 +6541,22 @@
     "pillar": "WAYOUT",
     "topic_tag": "Career",
     "cta": false
+  },
+  {
+    "parts": [
+      "You're not burned out from the work.\n\nYou're burned out from doing great work for people who will never notice it.",
+      "If this is you, start with my free 9-to-5 Exit Blueprint:\nhttps://bylovemason.com/blueprint"
+    ],
+    "status": "posted",
+    "threads_ids": [
+      "18350822242257964",
+      "17905456917416675"
+    ],
+    "date": "2026-12-15",
+    "slot": "2026-12-15 11:30",
+    "posted_at": "2026-12-15T11:32-05:00",
+    "pillar": "PAIN",
+    "topic_tag": "Side Hustle",
+    "cta": true
   }
 ]
