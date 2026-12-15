@@ -6526,5 +6526,20 @@
     "pillar": "PAIN",
     "topic_tag": "Side Hustle",
     "cta": true
+  },
+  {
+    "parts": [
+      "Dropshipping wants you to become an ecommerce expert.\n\nYour 9-5 already made you an expert in something. Start there."
+    ],
+    "status": "posted",
+    "threads_ids": [
+      "18079571417989674"
+    ],
+    "date": "2026-12-14",
+    "slot": "2026-12-14 21:00",
+    "posted_at": "2026-12-14T21:01-05:00",
+    "pillar": "WAYOUT",
+    "topic_tag": "Career",
+    "cta": false
   }
 ]
