@@ -6509,5 +6509,22 @@
     "pillar": "CALLOUT",
     "topic_tag": "Entrepreneurship",
     "cta": false
+  },
+  {
+    "parts": [
+      "Nothing like getting a 3% raise the same week the company announces record profits.",
+      "If you're done with it, grab my free 9-to-5 Exit Blueprint:\nhttps://bylovemason.com/blueprint"
+    ],
+    "status": "posted",
+    "threads_ids": [
+      "18081826994727991",
+      "17885676795628033"
+    ],
+    "date": "2026-12-14",
+    "slot": "2026-12-14 19:00",
+    "posted_at": "2026-12-14T19:04-05:00",
+    "pillar": "PAIN",
+    "topic_tag": "Side Hustle",
+    "cta": true
   }
 ]
