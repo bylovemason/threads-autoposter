@@ -6683,5 +6683,20 @@
     "pillar": "STORY",
     "topic_tag": "Entrepreneurship",
     "cta": false
+  },
+  {
+    "parts": [
+      "If you're the person everyone at work comes to when something breaks, follow this account.\n\nI'll show you how to get paid for that directly."
+    ],
+    "status": "posted",
+    "threads_ids": [
+      "18128877127937425"
+    ],
+    "date": "2026-12-16",
+    "slot": "2026-12-16 17:00",
+    "posted_at": "2026-12-16T17:05-05:00",
+    "pillar": "CALLOUT",
+    "topic_tag": "Career",
+    "cta": false
   }
 ]
