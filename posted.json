@@ -6749,5 +6749,20 @@
     "pillar": "STORY",
     "topic_tag": "Side Hustle",
     "cta": false
+  },
+  {
+    "parts": [
+      "This account is for people who stopped getting excited about promotions and started getting excited when someone they know quits to build their own thing."
+    ],
+    "status": "posted",
+    "threads_ids": [
+      "18084891416754159"
+    ],
+    "date": "2026-12-17",
+    "slot": "2026-12-17 17:00",
+    "posted_at": "2026-12-17T17:02-05:00",
+    "pillar": "CALLOUT",
+    "topic_tag": "Entrepreneurship",
+    "cta": false
   }
 ]
