@@ -6809,5 +6809,20 @@
     "pillar": "STORY",
     "topic_tag": "Career",
     "cta": false
+  },
+  {
+    "parts": [
+      "If you're in your 30s or 40s, good at your job, and quietly planning your way out, you're in the right place."
+    ],
+    "status": "posted",
+    "threads_ids": [
+      "17936091144424971"
+    ],
+    "date": "2026-12-18",
+    "slot": "2026-12-18 17:00",
+    "posted_at": "2026-12-18T17:01-05:00",
+    "pillar": "CALLOUT",
+    "topic_tag": "Side Hustle",
+    "cta": false
   }
 ]
