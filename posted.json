@@ -6884,5 +6884,20 @@
     "pillar": "CALLOUT",
     "topic_tag": "Career",
     "cta": false
+  },
+  {
+    "parts": [
+      "Somewhere right now, someone is Googling the exact thing you could explain in 5 minutes.\n\nThey'd pay you to skip the next 3 years."
+    ],
+    "status": "posted",
+    "threads_ids": [
+      "17905121847610958"
+    ],
+    "date": "2026-12-19",
+    "slot": "2026-12-19 21:00",
+    "posted_at": "2026-12-19T21:05-05:00",
+    "pillar": "WAYOUT",
+    "topic_tag": "Side Hustle",
+    "cta": false
   }
 ]
