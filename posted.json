@@ -7187,5 +7187,20 @@
     "pillar": "CALLOUT",
     "topic_tag": "Entrepreneurship",
     "cta": false
+  },
+  {
+    "parts": [
+      "Project managers.\n\nYou're responsible for everything and in charge of nothing.\n\nWhen it works, the team did great. When it fails, it's your project."
+    ],
+    "status": "posted",
+    "threads_ids": [
+      "18113573390123918"
+    ],
+    "date": "2026-12-23",
+    "slot": "2026-12-23 11:30",
+    "posted_at": "2026-12-23T11:31-05:00",
+    "pillar": "PAIN",
+    "topic_tag": "Career",
+    "cta": false
   }
 ]
